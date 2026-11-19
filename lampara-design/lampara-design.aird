@@ -11,6 +11,7 @@
   <semanticResources>pathmap://SysML16_PROFILES/SysML.profile.uml</semanticResources>
   <semanticResources>pathmap://SysML16_LIBRARIES/SysML-Standard-Library.notation</semanticResources>
   <semanticResources>pathmap://SysML16_LIBRARIES/SysML-Standard-Library.di</semanticResources>
+  <semanticResources>platform:/plugin/org.eclipse.papyrus.sysml16.nattable.requirement/resources/requirementTree.nattableconfiguration</semanticResources>
   <ownedViews xmi:type="viewpoint:DView" uid="_cpLEgN-NEfG9OqgpAegEgw">
     <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.properties.uml/description/umlProperties.odesign#//@ownedViewpoints[name='UmlProperties']"/>
   </ownedViews>

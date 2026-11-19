@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Blocks="http://www.eclipse.org/papyrus/sysml/1.6/SysML/Blocks" xmlns:PortsAndFlows="http://www.eclipse.org/papyrus/sysml/1.6/SysML/PortsAndFlows" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http://www.eclipse.org/papyrus/sysml/1.6/SysML/Blocks http://www.eclipse.org/papyrus/sysml/1.6/SysML#//blocks http://www.eclipse.org/papyrus/sysml/1.6/SysML/PortsAndFlows http://www.eclipse.org/papyrus/sysml/1.6/SysML#//portsandflows">
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Blocks="http://www.eclipse.org/papyrus/sysml/1.6/SysML/Blocks" xmlns:PortsAndFlows="http://www.eclipse.org/papyrus/sysml/1.6/SysML/PortsAndFlows" xmlns:Requirements="http://www.eclipse.org/papyrus/sysml/1.6/SysML/Requirements" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http://www.eclipse.org/papyrus/sysml/1.6/SysML/Blocks http://www.eclipse.org/papyrus/sysml/1.6/SysML#//blocks http://www.eclipse.org/papyrus/sysml/1.6/SysML/PortsAndFlows http://www.eclipse.org/papyrus/sysml/1.6/SysML#//portsandflows http://www.eclipse.org/papyrus/sysml/1.6/SysML/Requirements http://www.eclipse.org/papyrus/sysml/1.6/SysML#//requirements">
   <uml:Model xmi:id="_cou_oN-NEfG9OqgpAegEgw" name="lampara-SMA-design">
     <packageImport xmi:type="uml:PackageImport" xmi:id="_csca8N-NEfG9OqgpAegEgw">
       <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
@@ -8,10 +8,18 @@
       <importedPackage xmi:type="uml:Package" href="pathmap://SysML16_LIBRARIES/SysML-Standard-Library.uml#SysML.package_packagedElement_Libraries"/>
     </packageImport>
     <packagedElement xmi:type="uml:Package" xmi:id="_jctJMOAOEfGwhsrOgvp0lA" name="Especificación">
-      <packagedElement xmi:type="uml:Package" xmi:id="_oKg8IOAOEfGwhsrOgvp0lA" name="Pruebas"/>
       <packagedElement xmi:type="uml:Package" xmi:id="_922FsOAOEfGwhsrOgvp0lA" name="Componentes">
         <packagedElement xmi:type="uml:Package" xmi:id="_LJ3BoOAUEfGwhsrOgvp0lA" name="EM">
-          <packagedElement xmi:type="uml:Class" xmi:id="_i8xz0OE-EfG2url-E7TQYQ" name="EM"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_gcUSgOQNEfGXTo79EyU_Qw" name="EM">
+            <ownedAttribute xmi:type="uml:Property" xmi:id="_7RpWMOQNEfGXTo79EyU_Qw" name="sma_lamp" type="_NAhwMOFEEfGWpbE9pid2Dw" aggregation="composite" association="_7RnhAOQNEfGXTo79EyU_Qw">
+              <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_AtZ0QOQOEfGXTo79EyU_Qw" name="LiteralInteger1" value="1"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_AtbCYOQOEfGXTo79EyU_Qw" name="LiteralUnlimitedNatural1" value="1"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:type="uml:Property" xmi:id="_71JE0OQNEfGXTo79EyU_Qw" name="ca" type="_GVSzgOAhEfGwhsrOgvp0lA" aggregation="composite" association="_71H2sOQNEfGXTo79EyU_Qw">
+              <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_AUzHAOQOEfGXTo79EyU_Qw" name="LiteralInteger1" value="1"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_AUzuEOQOEfGXTo79EyU_Qw" name="LiteralUnlimitedNatural1" value="1"/>
+            </ownedAttribute>
+          </packagedElement>
         </packagedElement>
         <packagedElement xmi:type="uml:Package" xmi:id="_Nrt6YOAUEfGwhsrOgvp0lA" name="CA">
           <packagedElement xmi:type="uml:Package" xmi:id="_mFB_0ODeEfGjwZKWB9dmzA" name="sensores_actuadores">
@@ -122,7 +130,9 @@
           </packagedElement>
         </packagedElement>
         <packagedElement xmi:type="uml:Package" xmi:id="_QGeFkOAUEfGwhsrOgvp0lA" name="SMA">
-          <packagedElement xmi:type="uml:Package" xmi:id="_wFyoQOAcEfGwhsrOgvp0lA" name="SMA-COMP"/>
+          <packagedElement xmi:type="uml:Package" xmi:id="_wFyoQOAcEfGwhsrOgvp0lA" name="SMA-COMP">
+            <packagedElement xmi:type="uml:Class" xmi:id="_e5s38OQHEfGXTo79EyU_Qw" name="SMA_COMP"/>
+          </packagedElement>
           <packagedElement xmi:type="uml:Package" xmi:id="_7xA5QOAcEfGwhsrOgvp0lA" name="SMA-LAMP">
             <packagedElement xmi:type="uml:Class" xmi:id="_NAhwMOFEEfGWpbE9pid2Dw" name="SMA_LAMP">
               <ownedAttribute xmi:type="uml:Property" xmi:id="_Z-A6UuFEEfGWpbE9pid2Dw" name="placa" type="_CCPagOFAEfG2url-E7TQYQ" aggregation="composite" association="_Z9_sMOFEEfGWpbE9pid2Dw">
@@ -140,6 +150,12 @@
               <ownedAttribute xmi:type="uml:Property" xmi:id="_IZ-_sOFAEfG2url-E7TQYQ" name="Alto">
                 <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Real"/>
                 <defaultValue xmi:type="uml:LiteralReal" xmi:id="_KGWa4OFAEfG2url-E7TQYQ" name="" value="6.0"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:type="uml:Property" xmi:id="_tg--gOQUEfGXTo79EyU_Qw" name="agujeros_tornillos_mm">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+                <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_wIIm8OQUEfGXTo79EyU_Qw" name="LiteralInteger1" value="4"/>
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_wIJOAOQUEfGXTo79EyU_Qw" name="LiteralUnlimitedNatural1" value="4"/>
+                <defaultValue xmi:type="uml:LiteralInteger" xmi:id="_cYTw4OQVEfGXTo79EyU_Qw" name="" value="4"/>
               </ownedAttribute>
               <ownedAttribute xmi:type="uml:Property" xmi:id="_A9XAoeFBEfG2url-E7TQYQ" name="microcontrolador" type="_EQwV8OE_EfG2url-E7TQYQ" aggregation="composite" association="_A9UkYOFBEfG2url-E7TQYQ">
                 <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_HXFi0OFBEfG2url-E7TQYQ" name="LiteralInteger1" value="1"/>
@@ -208,8 +224,65 @@
             <ownedAttribute xmi:type="uml:Port" xmi:id="_Xa2eMOE9EfG2url-E7TQYQ" name="Port2" type="_A-_JEOAUEfGwhsrOgvp0lA" aggregation="composite"/>
           </packagedElement>
         </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_EzAJ8OQJEfGXTo79EyU_Qw" name="Lampara">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_6xgdkuQNEfGXTo79EyU_Qw" name="em" type="_gcUSgOQNEfGXTo79EyU_Qw" aggregation="composite" association="_6xf2gOQNEfGXTo79EyU_Qw">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KmUaIOQOEfGXTo79EyU_Qw" name="LiteralInteger1" value="1"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KmUaIeQOEfGXTo79EyU_Qw" name="LiteralUnlimitedNatural1" value="1"/>
+          </ownedAttribute>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="_6xf2gOQNEfGXTo79EyU_Qw" memberEnd="_6xgdkuQNEfGXTo79EyU_Qw _6xhEouQNEfGXTo79EyU_Qw">
+          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_6xgdkOQNEfGXTo79EyU_Qw" source="org.eclipse.papyrus">
+            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_6xgdkeQNEfGXTo79EyU_Qw" key="nature" value="UML_Nature"/>
+          </eAnnotations>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_6xhEouQNEfGXTo79EyU_Qw" name="lampara" type="_EzAJ8OQJEfGXTo79EyU_Qw" association="_6xf2gOQNEfGXTo79EyU_Qw"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="_7RnhAOQNEfGXTo79EyU_Qw" memberEnd="_7RpWMOQNEfGXTo79EyU_Qw _7Rp9QuQNEfGXTo79EyU_Qw">
+          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_7RovIOQNEfGXTo79EyU_Qw" source="org.eclipse.papyrus">
+            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_7RovIeQNEfGXTo79EyU_Qw" key="nature" value="UML_Nature"/>
+          </eAnnotations>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_7Rp9QuQNEfGXTo79EyU_Qw" name="em" type="_gcUSgOQNEfGXTo79EyU_Qw" association="_7RnhAOQNEfGXTo79EyU_Qw"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="_71H2sOQNEfGXTo79EyU_Qw" visibility="public" memberEnd="_71JE0OQNEfGXTo79EyU_Qw _71Jr4OQNEfGXTo79EyU_Qw">
+          <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_71IdwOQNEfGXTo79EyU_Qw" source="org.eclipse.papyrus">
+            <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_71IdweQNEfGXTo79EyU_Qw" key="nature" value="UML_Nature"/>
+          </eAnnotations>
+          <ownedEnd xmi:type="uml:Property" xmi:id="_71Jr4OQNEfGXTo79EyU_Qw" name="em" type="_gcUSgOQNEfGXTo79EyU_Qw" association="_71H2sOQNEfGXTo79EyU_Qw"/>
+        </packagedElement>
       </packagedElement>
-      <packagedElement xmi:type="uml:Package" xmi:id="_Y4OoYOAPEfGwhsrOgvp0lA" name="Requisitos funcionales"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="_Y4OoYOAPEfGwhsrOgvp0lA" name="Requisitos funcionales">
+        <packagedElement xmi:type="uml:Class" xmi:id="_RcHX0OQPEfGXTo79EyU_Qw" name="Interfaz_Usuario">
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_wytnQOQPEfGXTo79EyU_Qw" name="Monitorizacion_Variables_UI"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_5WRjwOQPEfGXTo79EyU_Qw" name="Control_Color_Luz"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="__2ehYOQPEfGXTo79EyU_Qw" name="Control_Nivel_Iluminacion"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_IGt5QOQQEfGXTo79EyU_Qw" name="Control_Velocidad_Ventilador"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_iVyLMOQxEfGz1ZUxvu5YmA" name="Encendido_sistema">
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_3BrLcOQxEfGz1ZUxvu5YmA" name="Orden_encendido"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_JDAC4OQyEfGz1ZUxvu5YmA" name="Información_inicial"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_VcwN0OQyEfGz1ZUxvu5YmA" name="Valores_configuración"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_wYn-YOQyEfGz1ZUxvu5YmA" name="Apagado_sistema">
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_CkJ6sOQzEfGz1ZUxvu5YmA" name="Apagado_SMA-COMP"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_MaoQkOQzEfGz1ZUxvu5YmA" name="APagado_SMA-LAMP"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_LCwpQOQ0EfGz1ZUxvu5YmA" name="Monitorización_entorno">
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_nv0DkOQ0EfGz1ZUxvu5YmA" name="Nivel_ruido"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_LR2YsOQ1EfGz1ZUxvu5YmA" name="Periodo_monitorización_ruido"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_TgueoOQ1EfGz1ZUxvu5YmA" name="Periodo_monitorización_CO2_hum_temp_ilu"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_ZvrUMOQ1EfGz1ZUxvu5YmA" name="Unidades_monitorización"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_fVfQsOQ2EfGz1ZUxvu5YmA" name="Modificación_actuadores">
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_txUBEOQ2EfGz1ZUxvu5YmA" name="Ajuste_LEDs"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_7lN10OQ2EfGz1ZUxvu5YmA" name="Ajuste_ventilador"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_fittAOQ5EfGccdlIfe415g" name="Comunicaciones_SMA_COMP_LAMP">
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_wyAqkOQ5EfGccdlIfe415g" name="Formato_Trama"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_BvpQYOQ6EfGccdlIfe415g" name="Posibles_comandos"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_YwqU8OQ6EfGccdlIfe415g" name="Codificacion_Nivel_Ruido"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_uO-3sOQ6EfGccdlIfe415g" name="Codificacion_LEDs"/>
+          <nestedClassifier xmi:type="uml:Class" xmi:id="_09HjoOQ6EfGccdlIfe415g" name="Codificacion_Temperatura"/>
+        </packagedElement>
+      </packagedElement>
     </packagedElement>
     <packagedElement xmi:type="uml:Package" xmi:id="_vviz0OAOEfGwhsrOgvp0lA" name="Diseño">
       <packagedElement xmi:type="uml:Package" xmi:id="_xXfpEOAOEfGwhsrOgvp0lA" name="Diseño-HW">
@@ -296,20 +369,6 @@
             <ownedEnd xmi:type="uml:Property" xmi:id="_aJIIsuFFEfGWpbE9pid2Dw" name="pc" type="_LVM1UOAcEfGwhsrOgvp0lA" association="_aJHhoOFFEfGWpbE9pid2Dw"/>
             <ownedEnd xmi:type="uml:Property" xmi:id="_aJIIs-FFEfGWpbE9pid2Dw" name="uart_to_usb" type="_RSoiwOE9EfG2url-E7TQYQ" association="_aJHhoOFFEfGWpbE9pid2Dw"/>
           </packagedElement>
-          <packagedElement xmi:type="uml:Association" xmi:id="_tbLoMOFFEfGWpbE9pid2Dw" memberEnd="_tbLoM-FFEfGWpbE9pid2Dw _tbMPQOFFEfGWpbE9pid2Dw">
-            <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_tbLoMeFFEfGWpbE9pid2Dw" source="org.eclipse.papyrus">
-              <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_tbLoMuFFEfGWpbE9pid2Dw" key="nature" value="UML_Nature"/>
-            </eAnnotations>
-            <ownedEnd xmi:type="uml:Property" xmi:id="_tbLoM-FFEfGWpbE9pid2Dw" name="ca" type="_GVSzgOAhEfGwhsrOgvp0lA" aggregation="composite" association="_tbLoMOFFEfGWpbE9pid2Dw"/>
-            <ownedEnd xmi:type="uml:Property" xmi:id="_tbMPQOFFEfGWpbE9pid2Dw" name="em" type="_i8xz0OE-EfG2url-E7TQYQ" association="_tbLoMOFFEfGWpbE9pid2Dw"/>
-          </packagedElement>
-          <packagedElement xmi:type="uml:Association" xmi:id="_vSUI8OFFEfGWpbE9pid2Dw" memberEnd="_vSVXEeFFEfGWpbE9pid2Dw _vSWlMOFFEfGWpbE9pid2Dw">
-            <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_vSUwAOFFEfGWpbE9pid2Dw" source="org.eclipse.papyrus">
-              <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_vSVXEOFFEfGWpbE9pid2Dw" key="nature" value="UML_Nature"/>
-            </eAnnotations>
-            <ownedEnd xmi:type="uml:Property" xmi:id="_vSVXEeFFEfGWpbE9pid2Dw" name="sma_lamp" type="_NAhwMOFEEfGWpbE9pid2Dw" aggregation="composite" association="_vSUI8OFFEfGWpbE9pid2Dw"/>
-            <ownedEnd xmi:type="uml:Property" xmi:id="_vSWlMOFFEfGWpbE9pid2Dw" name="em" type="_i8xz0OE-EfG2url-E7TQYQ" association="_vSUI8OFFEfGWpbE9pid2Dw"/>
-          </packagedElement>
         </packagedElement>
         <packagedElement xmi:type="uml:Package" xmi:id="_ahTQMODZEfGjwZKWB9dmzA" name="Componentes-HW">
           <packagedElement xmi:type="uml:Package" xmi:id="_8Laj8ODlEfGjwZKWB9dmzA" name="Componentes_HW_CA">
@@ -340,6 +399,70 @@
         </packagedElement>
       </packagedElement>
       <packagedElement xmi:type="uml:Package" xmi:id="_3TVVYOAOEfGwhsrOgvp0lA" name="Diseño-SW"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="_oKg8IOAOEfGwhsrOgvp0lA" name="Pruebas"/>
+      <packagedElement xmi:type="uml:Package" xmi:id="_NXgkAOQ9EfGccdlIfe415g" name="Types">
+        <packagedElement xmi:type="uml:DataType" xmi:id="_Y7dvYOQ9EfGccdlIfe415g" name="Byte"/>
+        <packagedElement xmi:type="uml:DataType" xmi:id="_3IIBoORFEfGvR5JVEPWzwg" name="UInt16">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_9Wr1oORFEfGvR5JVEPWzwg" name="tamaño_bytes">
+            <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_AP43YORGEfGvR5JVEPWzwg" name="LiteralInteger1" value="1"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_AP5ecORGEfGvR5JVEPWzwg" name="LiteralUnlimitedNatural1" value="1"/>
+            <defaultValue xmi:type="uml:LiteralInteger" xmi:id="_BVMSkORGEfGvR5JVEPWzwg" name="" value="2"/>
+          </ownedAttribute>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="_d1icsOQ9EfGccdlIfe415g" name="CodigoComando">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_g4fQUOQ9EfGccdlIfe415g" name="CMD_RUIDO">
+            <specification xmi:type="uml:LiteralString" xmi:id="_pKsXEOQ9EfGccdlIfe415g" name="" value="0x00"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_sVzoMOQ9EfGccdlIfe415g" name="CMD_LUMINOSIDAD">
+            <specification xmi:type="uml:LiteralString" xmi:id="_unO4QOQ9EfGccdlIfe415g" name="" value="0x01"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_v_z0wOQ9EfGccdlIfe415g" name="CMD_CO2">
+            <specification xmi:type="uml:LiteralString" xmi:id="_yEUqMOQ9EfGccdlIfe415g" name="" value="0x02"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_0HBhwOQ9EfGccdlIfe415g" name="CMD_HUMEDAD">
+            <specification xmi:type="uml:LiteralString" xmi:id="_12n3IOQ9EfGccdlIfe415g" name="" value="0x03"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_3iQ5kOQ9EfGccdlIfe415g" name="CMD_VENTILADOR">
+            <specification xmi:type="uml:LiteralString" xmi:id="_6VeBAOQ9EfGccdlIfe415g" name="" value="0x04"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_NTCeQOQ-EfGccdlIfe415g" name="CMD_LEDS">
+            <specification xmi:type="uml:LiteralString" xmi:id="_PM90UOQ-EfGccdlIfe415g" name="" value="0x05"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_SVcBIOQ-EfGccdlIfe415g" name="CMD_TEMPERATURA">
+            <specification xmi:type="uml:LiteralString" xmi:id="_TxvAAOQ-EfGccdlIfe415g" name="" value="0x06"/>
+          </ownedLiteral>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Enumeration" xmi:id="_ajuRMOQ-EfGccdlIfe415g" name="NivelRuido">
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_bdOsEOQ-EfGccdlIfe415g" name="RUIDO_BAJO">
+            <specification xmi:type="uml:LiteralString" xmi:id="_ncvyEOQ-EfGccdlIfe415g" name="" value="0"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_pU8p0OQ-EfGccdlIfe415g" name="RUIDO_INTERMEDIO">
+            <specification xmi:type="uml:LiteralString" xmi:id="_riPAwOQ-EfGccdlIfe415g" name="" value="1"/>
+          </ownedLiteral>
+          <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_s_ea0OQ-EfGccdlIfe415g" name="RUIDO_ALTO">
+            <specification xmi:type="uml:LiteralString" xmi:id="_u9F-EOQ-EfGccdlIfe415g" name="" value="2"/>
+          </ownedLiteral>
+        </packagedElement>
+        <packagedElement xmi:type="uml:DataType" xmi:id="_Um6s0OREEfGvR5JVEPWzwg" name="DatosLEDs">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_XZW_QOREEfGvR5JVEPWzwg" name="rojo" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_aAs08OREEfGvR5JVEPWzwg" name="verde" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_cKLC4OREEfGvR5JVEPWzwg" name="azul" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_etIH0OREEfGvR5JVEPWzwg" name="brillo" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:DataType" xmi:id="_iWn-EOREEfGvR5JVEPWzwg" name="TramaUART">
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_m6tNQOREEfGvR5JVEPWzwg" name="cabecera" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_pg-E4OREEfGvR5JVEPWzwg" name="longitud" type="_Y7dvYOQ9EfGccdlIfe415g"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_thmBsOREEfGvR5JVEPWzwg" name="comando" type="_d1icsOQ9EfGccdlIfe415g"/>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="_3BtGAOREEfGvR5JVEPWzwg" name="datos" type="_Y7dvYOQ9EfGccdlIfe415g">
+            <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-IcfMOREEfGvR5JVEPWzwg" name="LiteralInteger1" value="1"/>
+            <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-IdtUOREEfGvR5JVEPWzwg" name="LiteralUnlimitedNatural1" value="4"/>
+          </ownedAttribute>
+          <ownedAttribute xmi:type="uml:Property" xmi:id="__sUFsOREEfGvR5JVEPWzwg" name="crc" type="_3IIBoORFEfGvR5JVEPWzwg">
+            <defaultValue xmi:type="uml:LiteralString" xmi:id="_M_JYQORGEfGvR5JVEPWzwg" name="" value="0x0000"/>
+          </ownedAttribute>
+        </packagedElement>
+      </packagedElement>
     </packagedElement>
     <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_cqodEN-NEfG9OqgpAegEgw">
       <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cqrgYN-NEfG9OqgpAegEgw" source="http://www.eclipse.org/uml2/2.0.0/UML">
@@ -454,7 +577,6 @@
   <Blocks:NestedConnectorEnd xmi:id="_f6p1UODrEfGjwZKWB9dmzA" base_Element="_f6pOQODrEfGjwZKWB9dmzA" propertyPath="_ddPKMOBHEfGBzrW3OQ6tIQ" base_ConnectorEnd="_f6pOQODrEfGjwZKWB9dmzA"/>
   <Blocks:Block xmi:id="_RSv3gOE9EfG2url-E7TQYQ" base_Class="_RSoiwOE9EfG2url-E7TQYQ"/>
   <Blocks:Block xmi:id="_2tVpsOE9EfG2url-E7TQYQ" base_Class="_2tT0gOE9EfG2url-E7TQYQ"/>
-  <Blocks:Block xmi:id="_i8zB8OE-EfG2url-E7TQYQ" base_Class="_i8xz0OE-EfG2url-E7TQYQ"/>
   <Blocks:Block xmi:id="_EQ9xUOE_EfG2url-E7TQYQ" base_Class="_EQwV8OE_EfG2url-E7TQYQ"/>
   <Blocks:Block xmi:id="_CCTE4OFAEfG2url-E7TQYQ" base_Class="_CCPagOFAEfG2url-E7TQYQ"/>
   <Blocks:NestedConnectorEnd xmi:id="_XAlVUOFDEfGWpbE9pid2Dw" base_Element="_XAkuQeFDEfGWpbE9pid2Dw" propertyPath="_A9XAoeFBEfG2url-E7TQYQ" base_ConnectorEnd="_XAkuQeFDEfGWpbE9pid2Dw"/>
@@ -471,4 +593,37 @@
   <Blocks:NestedConnectorEnd xmi:id="_fjYc0uFDEfGWpbE9pid2Dw" base_Element="_fjYc0OFDEfGWpbE9pid2Dw" propertyPath="_PfKSoOFAEfG2url-E7TQYQ" base_ConnectorEnd="_fjYc0OFDEfGWpbE9pid2Dw"/>
   <Blocks:NestedConnectorEnd xmi:id="_fjYc0-FDEfGWpbE9pid2Dw" base_Element="_fjYc0eFDEfGWpbE9pid2Dw" propertyPath="_A9XAoeFBEfG2url-E7TQYQ" base_ConnectorEnd="_fjYc0eFDEfGWpbE9pid2Dw"/>
   <Blocks:Block xmi:id="_NAnPwOFEEfGWpbE9pid2Dw" base_Class="_NAhwMOFEEfGWpbE9pid2Dw"/>
+  <Blocks:Block xmi:id="_e5_y4OQHEfGXTo79EyU_Qw" base_Class="_e5s38OQHEfGXTo79EyU_Qw"/>
+  <Blocks:Block xmi:id="_EzG3oOQJEfGXTo79EyU_Qw" base_Class="_EzAJ8OQJEfGXTo79EyU_Qw"/>
+  <Blocks:Block xmi:id="_gcX84OQNEfGXTo79EyU_Qw" base_Class="_gcUSgOQNEfGXTo79EyU_Qw"/>
+  <Requirements:Requirement xmi:id="_RcJNAOQPEfGXTo79EyU_Qw" base_NamedElement="_RcHX0OQPEfGXTo79EyU_Qw" id="FUN-10" text="El sistema debe proporcionar una interfaz de usuario en pantalla para la monitorización ambiental y el control manual de los actuadores." base_Class="_RcHX0OQPEfGXTo79EyU_Qw"/>
+  <Requirements:Requirement xmi:id="_wyvccOQPEfGXTo79EyU_Qw" base_NamedElement="_wytnQOQPEfGXTo79EyU_Qw" id="UI-10" text="El sistema debe mostrar en pantalla el estado actualizado de las variables ambientales: nivel de ruido, nivel de CO2, humedad relativa, temperatura y luminosidad." base_Class="_wytnQOQPEfGXTo79EyU_Qw"/>
+  <Requirements:Requirement xmi:id="_5WTY8OQPEfGXTo79EyU_Qw" base_NamedElement="_5WRjwOQPEfGXTo79EyU_Qw" id="UI-20" text="La interfaz de usuario debe permitir al usuario modificar el color de la luz emitida por la tira de LEDs." base_Class="_5WRjwOQPEfGXTo79EyU_Qw"/>
+  <Requirements:Requirement xmi:id="__2g9oOQPEfGXTo79EyU_Qw" base_NamedElement="__2ehYOQPEfGXTo79EyU_Qw" id="UI-30" text="La interfaz de usuario debe permitir al usuario ajustar el nivel de intensidad de iluminación." base_Class="__2ehYOQPEfGXTo79EyU_Qw"/>
+  <Requirements:Requirement xmi:id="_IGvHYOQQEfGXTo79EyU_Qw" base_NamedElement="_IGt5QOQQEfGXTo79EyU_Qw" id="UI-40" text="La interfaz de usuario debe permitir al usuario regular la velocidad de giro del ventilador." base_Class="_IGt5QOQQEfGXTo79EyU_Qw"/>
+  <Requirements:Requirement xmi:id="_iV444OQxEfGz1ZUxvu5YmA" base_NamedElement="_iVyLMOQxEfGz1ZUxvu5YmA" id="FUN-20" text="El sistema debe poderse encender en cualquier momento por el usuario." base_Class="_iVyLMOQxEfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_3BuOwOQxEfGz1ZUxvu5YmA" base_NamedElement="_3BrLcOQxEfGz1ZUxvu5YmA" id="ENC-10" text="Por defecto, se arrancará en primer lugar SMA-LAMP, alimentando la lámpara, para a continuación arrancar SMA-COMP, en el computador de sobremesa." base_Class="_3BrLcOQxEfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_JDDGMOQyEfGz1ZUxvu5YmA" base_NamedElement="_JDAC4OQyEfGz1ZUxvu5YmA" id="ENC-20" text="En el momento de arrancar se ofrecerá la información de los sensores disponibles y se indicará el estado de aquellos que requieran un proceso de arranque más prolongado." base_Class="_JDAC4OQyEfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_VcyDAOQyEfGz1ZUxvu5YmA" base_NamedElement="_VcwN0OQyEfGz1ZUxvu5YmA" id="ENC-30" text="La lámpara debe arrancar respetando la última configuración utilizada en lo referente a leds y ventiladores. En el caso de ser la primera vez que se enciende se optará por una opción intermedia de luz blanca y ventilador apagado." base_Class="_VcwN0OQyEfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_wYqaoOQyEfGz1ZUxvu5YmA" base_NamedElement="_wYn-YOQyEfGz1ZUxvu5YmA" id="FUN-30" text="El usuario debe poder apagar el sistema en cualquier momento." base_Class="_wYn-YOQyEfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_CkR2gOQzEfGz1ZUxvu5YmA" base_NamedElement="_CkJ6sOQzEfGz1ZUxvu5YmA" id="AP-10" text="Si se apaga el sistema SMA-COMP, el sistema SMA-LAMP debe seguir funcionando con normalidad según la última configuración establecida." base_Class="_CkJ6sOQzEfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_Maqs0OQzEfGz1ZUxvu5YmA" base_NamedElement="_MaoQkOQzEfGz1ZUxvu5YmA" id="AP-20" text="En el momento de arrancar se ofrecerá la información de los sensores disponibles y se indicará el estado de aquellos que requieran un proceso de arranque más prolongado." base_Class="_MaoQkOQzEfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_LC2I0OQ0EfGz1ZUxvu5YmA" base_NamedElement="_LCwpQOQ0EfGz1ZUxvu5YmA" id="FUN-40" text="El sistema debe monitorear variables de nivel de ruido ambiente, nivel de CO2, nivel de temperatura, nivel de humedad relativa y nivel de luminosidad del entorno." base_Class="_LCwpQOQ0EfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_nv1RsOQ0EfGz1ZUxvu5YmA" base_NamedElement="_nv0DkOQ0EfGz1ZUxvu5YmA" id="MO-10" text="El nivel de ruido es una señal en voltaje. Deben considerarse las siguientes categorías según la lectura del ADC: Ruido bajo [0, 400], Ruido intermedio [401, 900], Ruido alto (> 900)." base_Class="_nv0DkOQ0EfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_LR9tcOQ1EfGz1ZUxvu5YmA" base_NamedElement="_LR2YsOQ1EfGz1ZUxvu5YmA" id="MO-20" text="El nivel de ruido debe monitorizarse cada 10 ms, pero en el interfaz humano solo debe&#xA;mostrarse la catergorı́a de ruido más alta alcanzada cada segundo." base_Class="_LR2YsOQ1EfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_TgwT0OQ1EfGz1ZUxvu5YmA" base_NamedElement="_TgueoOQ1EfGz1ZUxvu5YmA" id="MO-30" text="El nivel de CO2, humedad relativa, temperatura y la iluminancia, deben ser muestreados&#xA;cada 5 segundos y actualizarse en pantalla con el mismo periodo." base_Class="_TgueoOQ1EfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_Zvz3EOQ1EfGz1ZUxvu5YmA" base_NamedElement="_ZvrUMOQ1EfGz1ZUxvu5YmA" id="MO-40" text="La unidades a utilizar para las magnitudes muestreadas (salvo ruido) deben ser: CO2(PPM), humedad relativa (%), temperatura (ºC), iluminancia (lux)." base_Class="_ZvrUMOQ1EfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_fVl-YOQ2EfGz1ZUxvu5YmA" base_NamedElement="_fVfQsOQ2EfGz1ZUxvu5YmA" id="FUN-50" text="El usuario debe poder ajustar el comportamiento de los LEDs y del ventilador." base_Class="_fVfQsOQ2EfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_txXrcOQ2EfGz1ZUxvu5YmA" base_NamedElement="_txUBEOQ2EfGz1ZUxvu5YmA" id="AC-10" text="SMA-COMP debe ofrecer al usuario la posibilidad de cambiar el comportamiento de los LEDs. Para ellos debe suministrar la posibilidad de especificar el color con un código RGB, en el que se permita un valor entre 0 y 255 para cada color. Al mismo tiempo debe permitir codificar el nivel de iluminación con un código que pueda tomar valores entre 0 y 31." base_Class="_txUBEOQ2EfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_7lSuUOQ2EfGz1ZUxvu5YmA" base_NamedElement="_7lN10OQ2EfGz1ZUxvu5YmA" id="AC-20" text="SMA-COMP debe ofrecer al usuario la posibilidad de cambiar la velocidad del ventilador. Dicha velocidad se codifica en tanto por ciento con valores posibles entre 0 % y 100 %." base_Class="_7lN10OQ2EfGz1ZUxvu5YmA"/>
+  <Requirements:Requirement xmi:id="_fi-LsOQ5EfGccdlIfe415g" base_NamedElement="_fittAOQ5EfGccdlIfe415g" id="FUN-60" text="Las comunicaciónes entre SMA-COMP y SMA-LAMP deben seguir un protocolo establecido de comunicaciones." base_Class="_fittAOQ5EfGccdlIfe415g"/>
+  <Requirements:Requirement xmi:id="_wyDG0OQ5EfGccdlIfe415g" base_NamedElement="_wyAqkOQ5EfGccdlIfe415g" id="PC-10" text="Estructura de trama Cabecera (1B = 0xAA),  Longitud (1B), Comando (1B), Datos (nB), CRC (2B = 0x0000)" base_Class="_wyAqkOQ5EfGccdlIfe415g"/>
+  <Requirements:Requirement xmi:id="_BvqegOQ6EfGccdlIfe415g" base_NamedElement="_BvpQYOQ6EfGccdlIfe415g" id="PC-20" text="Los códigos de comando y la longitud en bytes de su campo de datos deben ser: 0x00 Nivel de ruido (1 B), 0x01 Nivel de luminosidad (2 B), 0x02 Concentración de CO2 (2 B), 0x03 Humedad relativa (2 B), 0x04 Porcentaje de velocidad del ventilador (1 B), 0x05 LEDs (4 B), 0x06 Temperatura (1 B)." base_Class="_BvpQYOQ6EfGccdlIfe415g"/>
+  <Requirements:Requirement xmi:id="_YwrjEOQ6EfGccdlIfe415g" base_NamedElement="_YwqU8OQ6EfGccdlIfe415g" id="PC-30" text="El campo de datos asociado al comando Nivel de ruido (0x00) debe codificarse con 1 byte según la siguiente interpretación: 0 = Ruido bajo (MO-10), 1 = Ruido intermedio (MO-10), 2 = Ruido alto (MO-10)." base_Class="_YwqU8OQ6EfGccdlIfe415g"/>
+  <Requirements:Requirement xmi:id="_uPAs4OQ6EfGccdlIfe415g" base_NamedElement="_uO-3sOQ6EfGccdlIfe415g" id="PC-40" text="El campo de datos asociado al comando LEDs (0x05) debe codificar en 4 bytes consecutivos el color rojo (Byte 1), el color verde (Byte 2), el color azul (Byte 3) y el nivel de iluminación o brillo (Byte 4)." base_Class="_uO-3sOQ6EfGccdlIfe415g"/>
+  <Requirements:Requirement xmi:id="_09JY0OQ6EfGccdlIfe415g" base_NamedElement="_09HjoOQ6EfGccdlIfe415g" id="PC-50" text="El campo de datos asociado al comando Temperatura (0x06) debe codificar el valor de temperatura en grados centígrados (ºC) sin decimales en 1 byte." base_Class="_09HjoOQ6EfGccdlIfe415g"/>
+  <Blocks:ValueType xmi:id="_Y7hZwOQ9EfGccdlIfe415g" base_DataType="_Y7dvYOQ9EfGccdlIfe415g"/>
+  <Blocks:ValueType xmi:id="_UnAMYOREEfGvR5JVEPWzwg" base_DataType="_Um6s0OREEfGvR5JVEPWzwg"/>
+  <Blocks:ValueType xmi:id="_iWrBYOREEfGvR5JVEPWzwg" base_DataType="_iWn-EOREEfGvR5JVEPWzwg"/>
+  <Blocks:ValueType xmi:id="_3INhMORFEfGvR5JVEPWzwg" base_DataType="_3IIBoORFEfGvR5JVEPWzwg"/>
 </xmi:XMI>
