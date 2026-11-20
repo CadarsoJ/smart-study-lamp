@@ -665,7 +665,7 @@
         "uuid": "ac54249b-7fc1-418e-84ff-fb4b39449782"
       }
     ],
-    "used_designators": "#PWR1-7,C1-4,J1-10,PIC\\-KIT4,PINES_ANALOGICOS1,R1,U1-2,USART1,Y1",
+    "used_designators": "#PWR1-7,C1-4,J1-10,PIC\\-KIT4,PINES_ANALOGICOS1,R1,Senores/Actuadores1,U1-2,USART1,Y1",
     "variants": []
   },
   "sheets": [

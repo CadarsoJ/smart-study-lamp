@@ -479,222 +479,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x04"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x04"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x04_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x05"
 			(pin_names
 				(offset 1.016)
@@ -2600,9 +2384,19 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "SPI / I2C\n"
+	(text "I2C"
 		(exclude_from_sim no)
-		(at 58.928 99.314 0)
+		(at 62.23 99.568 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "266f9914-c3b1-4532-9377-9ef1a2408db5")
+	)
+	(text "SPI"
+		(exclude_from_sim no)
+		(at 62.23 91.948 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2612,7 +2406,7 @@
 	)
 	(text "PWM"
 		(exclude_from_sim no)
-		(at 59.436 94.488 0)
+		(at 62.23 95.504 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2686,6 +2480,46 @@
 		(color 0 0 0 0)
 		(uuid "feab3cab-ceba-4612-a914-31ca65b56963")
 	)
+	(no_connect
+		(at 173.99 104.14)
+		(uuid "067d034a-6ad7-47e7-9474-db8718289195")
+	)
+	(no_connect
+		(at 173.99 106.68)
+		(uuid "1eaf9368-2394-4266-8b19-9a794feba2ba")
+	)
+	(no_connect
+		(at 173.99 109.22)
+		(uuid "27b7515e-8603-4099-af53-2aa8c6931055")
+	)
+	(no_connect
+		(at 173.99 111.76)
+		(uuid "4b055152-7f01-4f91-a3a6-f07286b21c5a")
+	)
+	(no_connect
+		(at 173.99 86.36)
+		(uuid "53fd42a2-15a3-45dc-b94c-0cab9770a4a5")
+	)
+	(no_connect
+		(at 173.99 101.6)
+		(uuid "57aaec9f-9712-43af-b531-29adcdffdea7")
+	)
+	(no_connect
+		(at 107.95 111.76)
+		(uuid "8777657e-2dd4-4e00-9dae-be171ed29b79")
+	)
+	(no_connect
+		(at 173.99 83.82)
+		(uuid "a67e4898-bfc9-4705-824e-f28ed02aa24d")
+	)
+	(no_connect
+		(at 173.99 88.9)
+		(uuid "c47a5203-8e98-4a42-9f10-ad867af5339f")
+	)
+	(no_connect
+		(at 173.99 99.06)
+		(uuid "d393d21f-0f31-4000-89a8-8cb0cf31c2b2")
+	)
 	(wire
 		(pts
 			(xy 173.99 76.2) (xy 177.8 76.2)
@@ -2758,16 +2592,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 111.76) (xy 78.74 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c8af2d3-2d3b-41f6-8de8-7b12dbaf60d1")
-	)
-	(wire
-		(pts
 			(xy 85.09 127) (xy 140.97 127)
 		)
 		(stroke
@@ -2775,6 +2599,16 @@
 			(type default)
 		)
 		(uuid "0f58d31c-4e19-4b44-bf56-fee75eeab962")
+	)
+	(wire
+		(pts
+			(xy 72.39 97.79) (xy 83.82 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "100b6d55-6243-4888-99b7-b9f0dcff6845")
 	)
 	(wire
 		(pts
@@ -2878,7 +2712,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 106.68) (xy 83.82 96.52)
+			(xy 83.82 106.68) (xy 83.82 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2895,16 +2729,6 @@
 			(type default)
 		)
 		(uuid "2ceccb31-6273-4044-b232-b54109ab2b3e")
-	)
-	(wire
-		(pts
-			(xy 107.95 111.76) (xy 78.74 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ded9513-47cf-4d5d-8e13-1e8953099cc2")
 	)
 	(wire
 		(pts
@@ -2948,16 +2772,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 101.6) (xy 71.12 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43a26d0e-ffa1-4e0d-aa2a-530598e9fbb8")
-	)
-	(wire
-		(pts
 			(xy 107.95 104.14) (xy 86.36 104.14)
 		)
 		(stroke
@@ -2998,13 +2812,13 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 96.52) (xy 71.12 96.52)
+			(xy 107.95 101.6) (xy 88.9 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4ce9ddc6-4077-4812-9032-97b30dc4c75a")
+		(uuid "466d46e3-c74f-47d6-ba72-0e909eba0c2f")
 	)
 	(wire
 		(pts
@@ -3108,7 +2922,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 109.22) (xy 81.28 99.06)
+			(xy 81.28 109.22) (xy 81.28 100.33)
 		)
 		(stroke
 			(width 0)
@@ -3158,7 +2972,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 104.14) (xy 86.36 93.98)
+			(xy 86.36 104.14) (xy 86.36 95.25)
 		)
 		(stroke
 			(width 0)
@@ -3178,6 +2992,16 @@
 	)
 	(wire
 		(pts
+			(xy 72.39 100.33) (xy 81.28 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d7cffc9-55b7-4234-82b1-87609adbe309")
+	)
+	(wire
+		(pts
 			(xy 71.12 116.84) (xy 107.95 116.84)
 		)
 		(stroke
@@ -3185,6 +3009,16 @@
 			(type default)
 		)
 		(uuid "7d9a681a-581b-4dd8-baa7-6b83b0dbaab9")
+	)
+	(wire
+		(pts
+			(xy 88.9 101.6) (xy 88.9 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81cd5ccf-8ff4-4995-be6b-1274b38ee655")
 	)
 	(wire
 		(pts
@@ -3288,6 +3122,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 99.06) (xy 91.44 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aabb9e96-f2b0-413f-a93d-ecd2d975bcef")
+	)
+	(wire
+		(pts
 			(xy 107.95 106.68) (xy 83.82 106.68)
 		)
 		(stroke
@@ -3368,13 +3212,23 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 99.06) (xy 71.12 99.06)
+			(xy 72.39 95.25) (xy 86.36 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ddb6d5b3-deae-4741-b0ae-96ed167a534f")
+		(uuid "d80f7483-d235-44a4-9b61-797a81400fb4")
+	)
+	(wire
+		(pts
+			(xy 91.44 90.17) (xy 72.39 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0a13f0e-e729-4016-ae12-adcec32007ce")
 	)
 	(wire
 		(pts
@@ -3385,6 +3239,16 @@
 			(type default)
 		)
 		(uuid "e0b2ad9a-f7c2-43b1-83b2-79e0c4245647")
+	)
+	(wire
+		(pts
+			(xy 91.44 99.06) (xy 91.44 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2ffeb60-ca2b-44f6-9ee0-31cf9568566d")
 	)
 	(wire
 		(pts
@@ -3438,6 +3302,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 92.71) (xy 72.39 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f553721f-039b-429c-8c39-40ba6061debb")
+	)
+	(wire
+		(pts
 			(xy 180.34 67.31) (xy 190.5 67.31)
 		)
 		(stroke
@@ -3445,16 +3319,6 @@
 			(type default)
 		)
 		(uuid "f77317d2-4772-433a-b00b-dba93a62860f")
-	)
-	(wire
-		(pts
-			(xy 71.12 93.98) (xy 86.36 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff7588b8-344b-4a40-9487-cc7d0c2930bc")
 	)
 	(label "AN2"
 		(at 184.15 69.85 0)
@@ -3466,8 +3330,8 @@
 		)
 		(uuid "0c0a51ae-9966-41a4-83ee-65791da0f28e")
 	)
-	(label "SCK{slash}SCL"
-		(at 88.9 106.68 0)
+	(label "SCL"
+		(at 92.71 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3487,7 +3351,7 @@
 		(uuid "44bd68ff-55df-45a5-a31c-2575cefa6203")
 	)
 	(label "SDO"
-		(at 88.9 111.76 0)
+		(at 92.71 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3506,8 +3370,18 @@
 		)
 		(uuid "6b12e6fa-540d-47a7-8992-f02af6dbae71")
 	)
+	(label "SCK"
+		(at 92.71 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "83984473-7878-4036-ac2f-8b0f3cce563f")
+	)
 	(label "CCP1"
-		(at 88.9 104.14 0)
+		(at 92.71 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3536,8 +3410,8 @@
 		)
 		(uuid "97d5f540-23c5-4814-856a-d79318c6d498")
 	)
-	(label "SDI{slash}SDA"
-		(at 88.9 109.22 0)
+	(label "SDA"
+		(at 92.71 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3586,7 +3460,7 @@
 		)
 		(uuid "da896db7-a300-4fe4-a022-5feeb524e70b")
 	)
-	(label "VSS"
+	(label "VDD"
 		(at 228.6 111.76 0)
 		(effects
 			(font
@@ -3930,7 +3804,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7427dc48-7770-4947-b8d3-4c12a760e4ad")
-		(property "Reference" "PINES_ANALOGICOS1"
+		(property "Reference" "J4"
 			(at 198.12 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3941,7 +3815,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x03"
+		(property "Value" "Pines analógicos"
 			(at 198.12 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3997,7 +3871,7 @@
 		(instances
 			(project "lampara-hw"
 				(path "/ac54249b-7fc1-418e-84ff-fb4b39449782"
-					(reference "PINES_ANALOGICOS1")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -4015,7 +3889,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84f1f1f3-8345-49c1-8268-05226d4bc51e")
-		(property "Reference" "J4"
+		(property "Reference" "J6"
 			(at 30.48 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4076,7 +3950,96 @@
 		(instances
 			(project "lampara-hw"
 				(path "/ac54249b-7fc1-418e-84ff-fb4b39449782"
-					(reference "J4")
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 67.31 95.25 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ccd47ba-d90c-4925-8205-9af65e2781b1")
+		(property "Reference" "J2"
+			(at 67.31 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Sensores/Actuadores"
+			(at 67.31 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+			(at 67.31 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 67.31 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a47dabd2-6fa5-4729-a5f4-40b7a1a884d7")
+		)
+		(pin "1"
+			(uuid "cc679a23-d2f3-4192-86dc-7e4a09289210")
+		)
+		(pin "4"
+			(uuid "b7e8187c-f36c-42b1-ac56-d0c6f489a045")
+		)
+		(pin "5"
+			(uuid "260f1c7a-1ca4-4317-b37e-244de058dc6f")
+		)
+		(pin "3"
+			(uuid "ce90150b-3e57-4b80-a3d4-eeda861eaa76")
+		)
+		(instances
+			(project "lampara-hw"
+				(path "/ac54249b-7fc1-418e-84ff-fb4b39449782"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -4094,7 +4057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96013607-fa23-4b02-8e4c-44968dbd12f1")
-		(property "Reference" "J5"
+		(property "Reference" "J7"
 			(at 30.48 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4155,7 +4118,7 @@
 		(instances
 			(project "lampara-hw"
 				(path "/ac54249b-7fc1-418e-84ff-fb4b39449782"
-					(reference "J5")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -4173,7 +4136,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa328ed0-7df4-40a9-8095-4ac52655d7b7")
-		(property "Reference" "PIC-KIT3"
+		(property "Reference" "J5"
 			(at 241.3 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4184,7 +4147,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x05"
+		(property "Value" "PIC-KIT3"
 			(at 241.3 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4246,7 +4209,7 @@
 		(instances
 			(project "lampara-hw"
 				(path "/ac54249b-7fc1-418e-84ff-fb4b39449782"
-					(reference "PIC-KIT3")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -4264,7 +4227,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b12cf318-a403-48b5-8033-c1a51bec6562")
-		(property "Reference" "USART1"
+		(property "Reference" "J3"
 			(at 66.04 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4274,7 +4237,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03"
+		(property "Value" "USART"
 			(at 66.04 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4329,7 +4292,7 @@
 		(instances
 			(project "lampara-hw"
 				(path "/ac54249b-7fc1-418e-84ff-fb4b39449782"
-					(reference "USART1")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -4987,7 +4950,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e76aa2f4-507d-44a8-97c4-9b562e154005")
-		(property "Reference" "J7"
+		(property "Reference" "J9"
 			(at 30.48 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5048,7 +5011,7 @@
 		(instances
 			(project "lampara-hw"
 				(path "/ac54249b-7fc1-418e-84ff-fb4b39449782"
-					(reference "J7")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -5215,92 +5178,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 66.04 99.06 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f4afc384-f980-4a1f-a866-0e5e120af350")
-		(property "Reference" "J2"
-			(at 66.04 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x04"
-			(at 66.04 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 66.04 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 66.04 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "31beeb22-b68d-4bae-8a03-a3f9e0b32ba9")
-		)
-		(pin "3"
-			(uuid "f26d83fe-ccb4-4606-9845-015a3f0f34a1")
-		)
-		(pin "2"
-			(uuid "fef5c6c8-9310-4510-998e-95202413df95")
-		)
-		(pin "1"
-			(uuid "46476c75-d084-4f6e-8245-8daac46357a4")
-		)
-		(instances
-			(project "lampara-hw"
-				(path "/ac54249b-7fc1-418e-84ff-fb4b39449782"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Regulator_Linear:LM7805_TO220")
 		(at 57.15 31.75 0)
 		(unit 1)
@@ -5396,7 +5273,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fcb0cd82-bca4-4d82-88f3-3367301b90b8")
-		(property "Reference" "J6"
+		(property "Reference" "J8"
 			(at 30.48 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5457,7 +5334,7 @@
 		(instances
 			(project "lampara-hw"
 				(path "/ac54249b-7fc1-418e-84ff-fb4b39449782"
-					(reference "J6")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -5485,7 +5362,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "Alimentación"
 			(at 22.86 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5555,7 +5432,7 @@
 		(dnp no)
 		(uuid "fea1765b-bcd3-4bb0-8015-909e5069dd7d")
 		(property "Reference" "Y1"
-			(at 185.42 91.44 90)
+			(at 189.484 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5565,8 +5442,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
-			(at 185.42 93.98 90)
+		(property "Value" "Crystal 20MHz"
+			(at 186.182 98.298 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
