@@ -1,0 +1,20 @@
+# Directorios generados por MPLAB X
+/build/
+/dist/
+/debug/
+
+# Configuracion local y privada de MPLAB X
+/nbproject/private/
+/nbproject/Makefile-local-*.mk
+
+# Registros temporales del IDE
+/defmplabxtrace.log
+/defmplabxtrace.log.inx
+
+# Configuracion local del editor
+/.vscode/
+
+# Archivos temporales de Windows
+Thumbs.db
+Desktop.ini
+/nbproject/Makefile-genesis.properties

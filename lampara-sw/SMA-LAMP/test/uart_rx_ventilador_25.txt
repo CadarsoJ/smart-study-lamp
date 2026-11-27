@@ -1,0 +1,3 @@
+// Trama 0x04 ventilador 25 %: AA LONGITUD(00 provisional) CMD DATO CRC(00 00)
+wait 100 ms
+AA 00 04 19 00 00

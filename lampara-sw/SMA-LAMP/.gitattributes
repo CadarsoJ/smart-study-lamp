@@ -1,0 +1,5 @@
+# Documentos PDF: archivos binarios
+*.pdf binary
+
+# Preservar las evidencias originales byte a byte
+/evidencias/** -text
