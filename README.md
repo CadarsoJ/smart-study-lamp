@@ -113,10 +113,6 @@ Los tests se compilan desde MPLAB X con configuraciones propias (`Test_UART`, `T
 - [ ] Construcción y verificación de la placa
 - [ ] Pruebas y entrega final
 
-## Autores
-
-- [Nombre 1](https://github.com/CadarsoJ)
-- [Nombre 2](https://github.com/usuario2)
 
 ## Licencia
 
